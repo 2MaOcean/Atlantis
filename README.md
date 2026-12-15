@@ -1,0 +1,41 @@
+# 亚特兰蒂斯 (Atlantis)
+
+Mindustry 模组 —— Java 版（Java / JVM mod）。
+
+- 内部名称：`atlantis`
+- 主类：`atlantis.AtlantisMod`
+- 最低游戏版本：160.3
+
+## 目录结构
+
+```
+mod.hjson                 # 模组元数据
+build.gradle.kts          # 构建脚本（结构来自官方 Java 模组模板）
+gradlew / gradlew.bat     # Gradle Wrapper
+gradle/wrapper/           # Wrapper 配置与 jar
+src/atlantis/             # Java 源码
+  AtlantisMod.java        # 主类：生命周期入口
+  content/                # 内容注册（物品、方块、单位……）
+  world/                  # 世界/阵营逻辑（预留）
+  ui/                     # 界面（预留）
+  util/                   # 工具类（预留）
+assets/                   # 打包进模组的资源
+  sprites/                # 贴图（32 位 RGBA PNG，按模组名加前缀）
+  bundles/                # 本地化文本 (bundle.properties)
+  maps/                   # 地图
+  scripts/                # JS 脚本（预留）
+.github/workflows/        # GitHub Actions：自动构建 & 发布
+```
+
+## 构建
+
+- **GitHub Actions**：push 后自动构建，产物在 Actions 的 Artifacts 中；
+  发布 Release 时自动把 `Atlantis.jar` 上传到 Release 资产。
+- 本地桌面测试：`./gradlew jar`（需要 JDK 17；产物仅桌面可运行）。
+- 本地全平台 jar：`ANDROID_HOME=<SDK路径> ./gradlew deploy`（需要 d8）。
+
+## 说明
+
+Java 模组打包成 jar 后，`mod.hjson`、编译后的 class 与 `assets/` 下的
+`sprites/`、`bundles/`、`maps/` 等会平铺到 jar 根目录（由 `build.gradle.kts`
+里的 `tasks.jar` 处理），游戏读取时自动识别。

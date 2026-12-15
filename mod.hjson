@@ -1,0 +1,20 @@
+# 游戏内显示的模组名
+displayName: "亚特兰蒂斯"
+
+# 内部名称（小写连字符），被依赖/引用时使用
+name: "atlantis"
+
+author: "2MaOcean"
+
+# Java 主类全限定名
+main: "atlantis.AtlantisMod"
+
+description: "亚特兰蒂斯 —— 沉没之城的失落科技。"
+
+version: "0.1.0"
+
+# 最低游戏版本
+minGameVersion: 160.3
+
+# 这是一个 Java 模组
+java: true
