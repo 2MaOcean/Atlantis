@@ -3,6 +3,7 @@ package atlantis;
 import arc.util.*;
 import mindustry.mod.*;
 import atlantis.content.AtlantisContent;
+import atlantis.world.AtlantisTeams;
 
 /**
  * 亚特兰蒂斯模组主类。
@@ -17,6 +18,8 @@ public class AtlantisMod extends Mod{
 
     public AtlantisMod(){
         Log.info("[亚特兰蒂斯] 主类已加载。");
+        // 尽早注册阵营队伍（在其它模组读取队伍名前）
+        AtlantisTeams.load();
         // 全局事件监听可在此注册，例如：
         // Events.on(ClientLoadEvent.class, e -> { ... });
     }

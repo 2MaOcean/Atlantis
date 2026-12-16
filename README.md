@@ -5,6 +5,18 @@ Mindustry 模组 —— Java 版（Java / JVM mod）。
 - 内部名称：`atlantis`
 - 主类：`atlantis.AtlantisMod`
 - 最低游戏版本：160.3
+- 版本：0.1.1
+
+## 阵营队伍
+
+| 队伍 | 颜色 | 队伍号 | 内部名 |
+|---|---|---|---|
+| 玩家·原住民 | 浅蓝 `7fd8ff` | 252 | `atlantis-native` |
+| 反叛军 | 深蓝 `2448b8` | 253 | `atlantis-rebel` |
+| 孢子 | 紫色 `a35bd6` | 254 | `atlantis-spore` |
+
+占用 252–254 高编号槽位，避开原版 0–6 和其它模组常用的低号段；
+255 留给原版 coreCapture 标记，未占用。注册入口：`src/atlantis/world/AtlantisTeams.java`。
 
 ## 目录结构
 
