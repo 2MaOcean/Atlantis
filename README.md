@@ -9,11 +9,13 @@ Mindustry 模组 —— Java 版（Java / JVM mod）。
 
 ## 阵营队伍
 
-| 队伍 | 颜色 | 队伍号 | 内部名 |
-|---|---|---|---|
-| 玩家·原住民 | 浅蓝 `7fd8ff` | 252 | `atlantis-native` |
-| 反叛军 | 深蓝 `2448b8` | 253 | `atlantis-rebel` |
-| 孢子 | 紫色 `a35bd6` | 254 | `atlantis-spore` |
+| 队伍 | 颜色 | 队伍号 | 关系 | 内部名 |
+|---|---|---|---|---|
+| 玩家·原住民 | 浅蓝 `7fd8ff` | 252 | 玩家 | `atlantis-native` |
+| 反叛军 | 深蓝 `2448b8` | 253 | 敌方 | `atlantis-rebel` |
+| 孢子 | 紫色 `a35bd6` | 254 | 敌方 | `atlantis-spore` |
+| 突弥尔 | 黄色 | 原版黄色队伍 | 友方 | — |
+| 原版红方（Crux） | 红色 | 原版队伍 2 | 敌方 | — |
 
 占用 252–254 高编号槽位，避开原版 0–6 和其它模组常用的低号段；
 255 留给原版 coreCapture 标记，未占用。注册入口：`src/atlantis/world/AtlantisTeams.java`。

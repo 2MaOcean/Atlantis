@@ -14,9 +14,9 @@ public final class AtlantisTeams{
 
     /** 玩家阵营：原住民（浅蓝）。 */
     public static final int NATIVE_ID = 252;
-    /** 反叛军（深蓝）。 */
+    /** 反叛军（深蓝，敌方）。 */
     public static final int REBEL_ID = 253;
-    /** 孢子（紫色）。 */
+    /** 孢子（紫色，主要敌人之一）。 */
     public static final int SPORE_ID = 254;
 
     public static final Team nativeTeam = Team.get(NATIVE_ID);

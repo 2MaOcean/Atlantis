@@ -47,13 +47,13 @@
 | 编号 | 名称 | 内部名 | 原版参考 | 说明 |
 |---|---|---|---|---|
 | E1 | 水系核心机 | `atlantis-tide-core` | `CoreBlock` 子类 | 玩家阵营核心；存物品+液体；浅蓝配色；反攻科技目标 |
-| E2 | 反叛军核心机 | `atlantis-rebel-core` | `CoreBlock` | 深蓝，反叛军可选核心 |
-| E3 | 孢巢核心 | `atlantis-spore-core` | `CoreBlock` | 紫色，孢子势力可选核心 |
+| E2 | 反叛军核心机 | `atlantis-rebel-core` | `CoreBlock` | 深蓝，敌方阵营核心 |
+| E3 | 孢巢核心 | `atlantis-spore-core` | `CoreBlock` | 紫色，敌方孢子势力核心 |
 | E4 | 潮汐炮塔 | `atlantis-tide-turret` | `ItemTurret` | 使用珊瑚/海晶石弹药，水属性攻击 |
 | E5 | 深海鱼雷发射器 | `atlantis-torpedo-turret` | `ItemTurret`（对地/对舰、不对空） | 浮于深海，发射鱼雷 |
 | E6 | 潮汐墙 | `atlantis-tidal-wall` | `Wall` | 海晶石造价，高血量 |
 | E7 | 原住民水上/两栖单位 | 待定 | `UnitType`（naval/hover） | 潜潮者系列，玩家海军线 |
-| E8 | 孢子浮游单位 | 待定 | `UnitType`（fly/hover） | 紫色孢子势力单位 |
+| E8 | 孢子浮游单位 | 待定 | `UnitType`（fly/hover） | 紫色敌方孢子单位 |
 
 ## F. 战役与剧情（后续）
 
@@ -62,8 +62,8 @@
 | F1 | 浅海矿场 | 教学关：采海床矿、架传送带桥 |
 | F2 | 热泉争夺 | 建设热泉发电机与硫化氢收集器 |
 | F3 | 深海通道 | 深海桥、鱼雷、深海设施 |
-| F4 | 反攻港口（终章） | 水系核心机反攻，突弥尔星际运输设备 |
-| F5 | 突弥尔星际运输站 | 敌方目标建筑，可作摧毁任务（后续） |
+| F4 | 反攻港口（终章） | 水系核心机反攻，对抗孢子/反叛军/红方 |
+| F5 | 突弥尔星际运输站 | 友方支援设施，可作剧情设施（后续） |
 
 ## 推荐先做的 P0 清单
 
