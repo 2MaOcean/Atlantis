@@ -26,6 +26,8 @@ public final class AtlantisContent{
         AtlantisBlocks.load();
         Log.info("[亚特兰蒂斯] 注册防御…");
         AtlantisDefense.load();
+        Log.info("[亚特兰蒂斯] 注册陆地内容…");
+        AtlantisLand.load();
         Log.info("[亚特兰蒂斯] 注册工厂…");
         AtlantisFactories.load();
         Log.info("[亚特兰蒂斯] 注册单位…");
