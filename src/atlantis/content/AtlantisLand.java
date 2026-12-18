@@ -73,9 +73,9 @@ public final class AtlantisLand{
     }
 
     private static void loadTerrain(){
-        starmelLandOre = new OreBlock("ore-starmel-land", AtlantisItems.landBrick);
-        starmelStarOre = new OreBlock("ore-starmel-star", AtlantisItems.starCrystal);
-        cruxLandOre = new OreBlock("ore-crux-land", mindustry.content.Items.copper);
+        starmelLandOre = new OreBlock("starmel-land-ore", AtlantisItems.landBrick);
+        starmelStarOre = new OreBlock("starmel-star-ore", AtlantisItems.starCrystal);
+        cruxLandOre = new OreBlock("crux-land-ore", mindustry.content.Items.copper);
         cruxBasalt = new Wall("crux-basalt"){{
             health = 600; placeableLiquid = false;
         }};

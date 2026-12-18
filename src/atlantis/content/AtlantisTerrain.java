@@ -48,32 +48,32 @@ public final class AtlantisTerrain{
     }
 
     private static void loadOres(){
-        coralOre = ore("ore-coral", AtlantisItems.coral);
-        coralWallOre = ore("ore-wall-coral", AtlantisItems.coral);
+        coralOre = ore("coral-ore", AtlantisItems.coral);
+        coralWallOre = ore("coral-wall-ore", AtlantisItems.coral);
         coralWallOre.wallOre = true;
 
-        sulfurOre = ore("ore-sulfur", AtlantisItems.sulfur);
-        sulfurWallOre = ore("ore-wall-sulfur", AtlantisItems.sulfur);
+        sulfurOre = ore("sulfur-ore", AtlantisItems.sulfur);
+        sulfurWallOre = ore("sulfur-wall-ore", AtlantisItems.sulfur);
         sulfurWallOre.wallOre = true;
 
-        crystalOre = ore("ore-crystal", AtlantisItems.rawCrystal);
-        crystalWallOre = ore("ore-wall-crystal", AtlantisItems.rawCrystal);
+        crystalOre = ore("crystal-ore", AtlantisItems.rawCrystal);
+        crystalWallOre = ore("crystal-wall-ore", AtlantisItems.rawCrystal);
         crystalWallOre.wallOre = true;
 
-        quartzOre = ore("ore-quartz", AtlantisItems.quartz);
-        sandOre = ore("ore-sand", AtlantisItems.seaSand);
-        phosphateOre = ore("ore-phosphate", AtlantisItems.phosphate);
-        manganeseOre = ore("ore-manganese", AtlantisItems.titaniumSponge);
+        quartzOre = ore("quartz-ore", AtlantisItems.quartz);
+        sandOre = ore("sand-ore", AtlantisItems.seaSand);
+        phosphateOre = ore("phosphate-ore", AtlantisItems.phosphate);
+        manganeseOre = ore("manganese-ore", AtlantisItems.titaniumSponge);
 
-        copperOre = ore("ore-copper", mindustry.content.Items.copper);
-        leadOre = ore("ore-lead", mindustry.content.Items.lead);
-        coalOre = ore("ore-coal", mindustry.content.Items.coal);
-        titaniumOre = ore("ore-titanium", mindustry.content.Items.titanium);
-        thoriumOre = ore("ore-thorium", mindustry.content.Items.thorium);
+        copperOre = ore("copper-ore", mindustry.content.Items.copper);
+        leadOre = ore("lead-ore", mindustry.content.Items.lead);
+        coalOre = ore("coal-ore", mindustry.content.Items.coal);
+        titaniumOre = ore("titanium-ore", mindustry.content.Items.titanium);
+        thoriumOre = ore("thorium-ore", mindustry.content.Items.thorium);
 
-        crystalCluster = ore("ore-crystal-cluster", AtlantisItems.rawCrystal);
-        sporeOre = ore("ore-spore", mindustry.content.Items.sporePod);
-        relicOre = ore("ore-relic", AtlantisItems.ancientFossil);
+        crystalCluster = ore("crystal-cluster", AtlantisItems.rawCrystal);
+        sporeOre = ore("spore-ore", mindustry.content.Items.sporePod);
+        relicOre = ore("relic-ore", AtlantisItems.ancientFossil);
     }
 
     private static Floor floor(String name, String color){
