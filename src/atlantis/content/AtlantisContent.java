@@ -26,6 +26,10 @@ public final class AtlantisContent{
         AtlantisBlocks.load();
         Log.info("[亚特兰蒂斯] 注册工厂…");
         AtlantisFactories.load();
+        Log.info("[亚特兰蒂斯] 注册单位…");
+        AtlantisUnits.load();
+        Log.info("[亚特兰蒂斯] 注册状态与天气…");
+        AtlantisStatusWeather.load();
         Log.info("[亚特兰蒂斯] 内容注册完成。");
     }
 }
