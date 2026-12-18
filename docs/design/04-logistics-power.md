@@ -65,9 +65,9 @@
 | P11 | 生物发电机 | `atlantis-bio-generator` | ConsumeGenerator | T1 | 烧海藻/生物燃油，1.2 产出 |
 | P12 | 聚变反应堆 | `atlantis-fusion-reactor` | ImpactReactor | T4 | 聚变燃料，大功率 120 产出 |
 | P13 | 反物质反应堆 | `atlantis-antimatter-reactor` | NuclearReactor | T5 | 终局，260 产出 |
-| P14 | 电池 | `atlantis-battery` | Battery | T0 | 4000 容量 |
-| P15 | 大型电池 | `atlantis-battery-large` | Battery | T2 | 50000 容量 |
-| P16 | 热泉电池 | `atlantis-thermal-battery` | Battery | T3 | 80000 容量，抗热 |
+| P14 | 潮汐蓄电池 | `atlantis-tidal-battery` | Battery | T0 | 4000 容量 |
+| P15 | 大型蓄电池 | `atlantis-tidal-battery-large` | Battery | T2 | 50000 容量 |
+| P16 | 热泉蓄电池 | `atlantis-thermal-battery` | Battery | T3 | 80000 容量，抗热 |
 | P17 | 电力节点 | `atlantis-power-node` | PowerNode | T0 | 10 连接，6 射程 |
 | P18 | 大型电力节点 | `atlantis-power-node-large` | PowerNode | T2 | 15 连接，15 射程 |
 | P19 | 深海节点 | `atlantis-deep-node` | PowerNode | T3 | 浮空，20 连接，20 射程 |
