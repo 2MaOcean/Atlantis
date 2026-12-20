@@ -26,10 +26,14 @@ public final class AtlantisContent{
         AtlantisBlocks.load();
         Log.info("[亚特兰蒂斯] 注册防御…");
         AtlantisDefense.load();
+        Log.info("[亚特兰蒂斯] 注册防御辅助…");
+        AtlantisDefense2.load();
         Log.info("[亚特兰蒂斯] 注册陆地内容…");
         AtlantisLand.load();
         Log.info("[亚特兰蒂斯] 注册物流电力扩展…");
         AtlantisLogistics2.load();
+        Log.info("[亚特兰蒂斯] 注册物流电力续篇…");
+        AtlantisLogistics3.load();
         Log.info("[亚特兰蒂斯] 注册工厂…");
         AtlantisFactories.load();
         Log.info("[亚特兰蒂斯] 注册第二批工厂…");
@@ -38,6 +42,8 @@ public final class AtlantisContent{
         AtlantisMachines.load();
         Log.info("[亚特兰蒂斯] 注册单位…");
         AtlantisUnits.load();
+        Log.info("[亚特兰蒂斯] 注册高级单位设施…");
+        AtlantisUnits2.load();
         Log.info("[亚特兰蒂斯] 注册状态与天气…");
         AtlantisStatusWeather.load();
         Log.info("[亚特兰蒂斯] 内容注册完成。");
