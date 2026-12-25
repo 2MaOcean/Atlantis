@@ -11,7 +11,7 @@ main: "atlantis.AtlantisMod"
 
 description: "亚特兰蒂斯 —— 沉没之城的失落科技。"
 
-version: "0.2.0"
+version: "0.3.0"
 
 # 最低游戏版本
 minGameVersion: 160.3

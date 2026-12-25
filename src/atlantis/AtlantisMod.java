@@ -26,7 +26,8 @@ public class AtlantisMod extends Mod{
 
     @Override
     public void init(){
-        Log.info("[亚特兰蒂斯] init 完成，版本 @。", "0.2.0");
+        atlantis.world.AtlantisTide.init();
+        Log.info("[亚特兰蒂斯] init 完成，版本 @。", "0.3.0");
     }
 
     @Override

@@ -46,6 +46,10 @@ public final class AtlantisContent{
         AtlantisUnits2.load();
         Log.info("[亚特兰蒂斯] 注册状态与天气…");
         AtlantisStatusWeather.load();
+        Log.info("[亚特兰蒂斯] 注册空间站物流…");
+        atlantis.world.AtlantisStationBlocks.loadAll();
+        Log.info("[亚特兰蒂斯] 注册亚特兰蒂斯星球…");
+        AtlantisPlanet.load();
         Log.info("[亚特兰蒂斯] 内容注册完成。");
     }
 }
