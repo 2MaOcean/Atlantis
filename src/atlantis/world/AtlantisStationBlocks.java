@@ -120,7 +120,7 @@ public class AtlantisStationBlocks{
 
                     if(liquids.currentAmount() > 0.01f){
                         if(AtlantisStationNetwork.sendLiquid(dest, liquids.current(), liquids.currentAmount()) > 0f){
-                            liquids.clear();
+                            liquids.set(liquids.current(), 0f);
                         }
                     }
                 }
